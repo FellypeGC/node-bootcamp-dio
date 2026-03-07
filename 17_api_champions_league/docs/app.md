@@ -21,7 +21,7 @@ realizar operações CRUD (Create, Read, Update, Delete).
 
 ------------------------------------------------------------------------
 
-# 🧰 Tecnologias utilizadas
+# Tecnologias utilizadas
 
 -   Node.js
 -   Express
@@ -73,25 +73,25 @@ realizar operações CRUD (Create, Read, Update, Delete).
 
 # 🚀 Como executar o projeto
 
-### 1️⃣ Clonar o repositório
+### 1 - Clonar o repositório
 
 ``` bash
 git clone https://github.com/FellypeGC/node-bootcamp-dio.git
 ```
 
-### 2️⃣ Entrar na pasta do projeto
+### 2 - Entrar na pasta do projeto
 
 ``` bash
 cd node-bootcamp-dio/17_api_champions_league
 ```
 
-### 3️⃣ Instalar dependências
+### 3️3 - Instalar dependências
 
 ``` bash
 npm install
 ```
 
-### 4️⃣ Executar a aplicação
+### 4️4 - Executar a aplicação
 
 ``` bash
 npm run dev
@@ -105,7 +105,7 @@ npm start
 
 ------------------------------------------------------------------------
 
-# 🌐 Endpoints principais
+# Endpoints principais
 
 ## Players
 
@@ -126,7 +126,7 @@ npm start
 
 ------------------------------------------------------------------------
 
-# 📖 Conceitos aplicados
+# Conceitos aplicados
 
 -   Arquitetura em camadas
 -   API RESTful
@@ -137,7 +137,7 @@ npm start
 
 ------------------------------------------------------------------------
 
-# 👨‍💻 Autor
+# Autor
 
 **Fellype Gabriel**
 
