@@ -1,0 +1,144 @@
+# ⚽ Champions League API
+
+API REST desenvolvida em **Node.js + Express + TypeScript** para gerenciar informações relacionadas à Champions League, como jogadores e clubes.
+
+Este projeto foi desenvolvido como parte de um **bootcamp de Node.js**, com foco na criação de APIs REST organizadas utilizando boas práticas de arquitetura.
+
+------------------------------------------------------------------------
+
+# 📌 Funcionalidades
+
+-   Listar jogadores
+-   Buscar jogador por ID
+-   Criar novo jogador
+-   Atualizar informações de jogador
+-   Remover jogador
+-   Listar clubes
+-   Buscar clube por ID
+
+A API segue os princípios de **arquitetura RESTful**, permitindo
+realizar operações CRUD (Create, Read, Update, Delete).
+
+------------------------------------------------------------------------
+
+# 🧰 Tecnologias utilizadas
+
+-   Node.js
+-   Express
+-   TypeScript
+-   TSX / Node runtime
+-   REST API
+-   JavaScript / TypeScript Modules
+
+------------------------------------------------------------------------
+
+# 📂 Estrutura do Projeto
+
+  src
+    ├── controllers
+    │    ├── clubs-controller.ts
+    │    └── players-controller.ts
+    │
+    ├── services
+    │    ├── clubs-service.ts
+    │    └── players-service.ts
+    │
+    ├── repositories
+    │    ├── clubs-repository.ts
+    │    └── players-repository.ts
+    │
+    ├── models
+    │    ├── club-model.ts
+    │    └── player-model.ts
+    │
+    ├── routes
+    │    ├── clubs-routes.ts
+    │    └── players-routes.ts
+    │
+    └── server.ts
+
+### Camadas da aplicação
+
+**Routes** - Define os endpoints da API.
+
+**Controllers** - Responsáveis por receber requisições HTTP.
+
+**Services** - Contêm a lógica de negócio.
+
+**Repositories** - Responsáveis pelo acesso aos dados.
+
+**Models** - Definem as estruturas de dados utilizadas pela aplicação.
+
+------------------------------------------------------------------------
+
+# 🚀 Como executar o projeto
+
+### 1️⃣ Clonar o repositório
+
+``` bash
+git clone https://github.com/FellypeGC/node-bootcamp-dio.git
+```
+
+### 2️⃣ Entrar na pasta do projeto
+
+``` bash
+cd node-bootcamp-dio/17_api_champions_league
+```
+
+### 3️⃣ Instalar dependências
+
+``` bash
+npm install
+```
+
+### 4️⃣ Executar a aplicação
+
+``` bash
+npm run dev
+```
+
+ou
+
+``` bash
+npm start
+```
+
+------------------------------------------------------------------------
+
+# 🌐 Endpoints principais
+
+## Players
+
+  Método   Endpoint       Descrição
+  -------- -------------- --------------------------
+  GET      /players       Lista todos os jogadores
+  GET      /players/:id   Busca jogador por ID
+  POST     /players       Cria novo jogador
+  PUT      /players/:id   Atualiza jogador
+  DELETE   /players/:id   Remove jogador
+
+## Clubs
+
+  Método   Endpoint     Descrição
+  -------- ------------ -----------------------
+  GET      /clubs       Lista todos os clubes
+  GET      /clubs/:id   Busca clube por ID
+
+------------------------------------------------------------------------
+
+# 📖 Conceitos aplicados
+
+-   Arquitetura em camadas
+-   API RESTful
+-   CRUD
+-   Separação de responsabilidades
+-   Organização de projetos Node.js
+-   Tipagem com TypeScript
+
+------------------------------------------------------------------------
+
+# 👨‍💻 Autor
+
+**Fellype Gabriel**
+
+-   Linkedin: https://www.linkedin.com/in/fllpdev/
