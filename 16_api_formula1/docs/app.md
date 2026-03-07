@@ -24,7 +24,7 @@ A API segue os princípios de **arquitetura RESTful** para consulta de dados de 
 * [TypeScript](https://www.typescriptlang.org/) – Superset do JavaScript com tipagem estática
 * [TSX](https://www.npmjs.com/package/tsx) – Executor de arquivos TypeScript para desenvolvimento
 * [TSUP](https://tsup.egoist.dev/) – Bundler para build e geração de arquivos de distribuição
-*   REST API
+* [REST API](https://restfulapi.net/) – Arquitetura para desenvolvimento de APIs baseada em HTTP
 
 ------------------------------------------------------------------------
 

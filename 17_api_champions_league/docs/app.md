@@ -23,12 +23,12 @@ realizar operações CRUD (Create, Read, Update, Delete).
 
 # Tecnologias utilizadas
 
--   Node.js
--   Express
--   TypeScript
--   TSX / Node runtime
--   REST API
--   JavaScript / TypeScript Modules
+* [Node.js](https://nodejs.org/) – Ambiente de execução JavaScript no servidor  
+* [Express](https://expressjs.com/) – Framework web minimalista para criação de APIs e aplicações no Node.js  
+* [TypeScript](https://www.typescriptlang.org/) – Superset do JavaScript com tipagem estática  
+* [TSX](https://www.npmjs.com/package/tsx) – Executor de arquivos TypeScript para desenvolvimento  
+* [REST API](https://restfulapi.net/) – Arquitetura para desenvolvimento de APIs baseada em HTTP  
+* [ECMAScript Modules](https://nodejs.org/api/esm.html) – Sistema moderno de módulos do JavaScript
 
 ------------------------------------------------------------------------
 
